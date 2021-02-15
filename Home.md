@@ -8,4 +8,4 @@ Objectives:
 
 1.2.- Intensity climatology, based on 1h accumulation
 
-2.- Expand this climatological analysis to other databases.
+2.- Expand this climatological analysis to other databases and convert it into a package.
